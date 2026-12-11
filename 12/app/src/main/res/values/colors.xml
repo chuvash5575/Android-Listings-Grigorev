@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="in_stock">#2E7D32</color>
+    <color name="out_of_stock">#C62828</color>
+    <color name="card_background">#F5F5F5</color>
+</resources>
